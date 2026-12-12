@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TreeRoute – James Miller</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #111;
+      color: #fff;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      min-height: 100vh;
+    }
+
+    .photo {
+      min-height: 100vh;
+      background-position: center;
+      background-size: cover;
+    }
+
+    .team { background-image: url("Assets/Images/Trreroute.jpg"); }
+    .france { background-image: url("Assets/Images/France.jpg"); }
+
+    .content {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      width: min(680px, calc(100% - 40px));
+      padding: clamp(24px, 5vw, 52px);
+      border: 2px solid #43b96b;
+      background: rgb(0 0 0 / 82%);
+      box-shadow: 12px 12px 0 #1f6b3d;
+      transform: translate(-50%, -50%);
+    }
+
+    .tag { color: #43b96b; font-weight: 700; }
+
+    h1 {
+      margin: 16px 0;
+      font-size: clamp(2.4rem, 8vw, 5rem);
+      line-height: 0.9;
+    }
+
+    p {
+      max-width: 55ch;
+      font-family: ui-sans-serif, system-ui, sans-serif;
+      font-size: 1.1rem;
+      line-height: 1.55;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 16px;
+      color: #fff;
+      text-decoration: none;
+      border-bottom: 2px solid #43b96b;
+    }
+
+    @media (max-width: 640px) {
+      .gallery { grid-template-columns: 1fr; }
+      .photo { min-height: 50vh; }
+      .content { position: absolute; }
+    }
+  </style>
+</head>
+<body>
+  <div class="gallery" aria-label="TreeRoute photos">
+    <div class="photo team" role="img" aria-label="The TreeRoute team presenting at the hackathon"></div>
+    <div class="photo france" role="img" aria-label="A team meal during the trip"></div>
+  </div>
+
+  <main class="content">
+    <div class="tag">&gt; PROJECT.LOG() / TREEROUTE</div>
+    <h1>TreeRoute</h1>
+    <p class="tag">Hackathon Winner · Portershed · Jan 2026</p>
+    <p>Built a pandas soil analyser in eight hours to help improve seedling survival, then presented it to a panel of judges and won first place out of eight teams.</p>
+    <a href="index.html#work">← Back to selected work</a>
+  </main>
+</body>
+</html>
