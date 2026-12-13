@@ -840,9 +840,9 @@
   <a href="#values">About Me</a>
   <a href="#ise">ISE</a>
   <a href="#work">Projects</a>
-  <a href="#events">Events@UL</a>
   <a href="#education">Education</a>
   <a href="#toolkit">Skills</a>
+  <a href="#events">Events@UL</a>
   <a href="#away">Interests</a>
   <a href="#contact">Contact</a>
 </nav>
@@ -866,7 +866,7 @@
       <ul>
         <li>Backend engineering</li>
         <li>Machine learning and AI</li>
-        <li>Embedded Systems</li>
+        <li>Embedded systems</li>
       </ul>
     </aside>
   </div>
@@ -927,7 +927,7 @@
       <ul>
         <li>Memory Hierarchy Explorer</li>
         <li>Exclusive to Linux</li>
-        <li>Reads system info files e.g CPU, RAM, USB and PCI buses</li>
+        <li>Reads system information files, e.g. CPU, RAM, USB and PCI buses.</li>
       </ul>
       <div class="pills">
         <span>Java</span>
@@ -952,7 +952,7 @@
 
     <a class="work-card work-link" href="Projects.html#noted" aria-label="Open the Noted project">
       <h3>Noted</h3>
-      <p>Event Hosting site made on 3B</p>
+      <p>Event-hosting site made on 3B</p>
       <ul>
         <li>Allows organisers to host events without having to manually handle money.</li>
         <li>For more information about its creation, see Events.</li>
@@ -963,76 +963,6 @@
       </div>
     </a>
   </div>
-</section>
-
-<section id="events">
-  <h2><a href="EventsUL.html">Events@UL</a></h2>
-  <a class="event-feature event-link" href="EventsUL.html#whopathon" aria-label="Open the Whopathon section">
-    <div class="event-copy">
-      <p class="tag">&gt; WHOPATHON</p>
-      <h3>WHOPATHON</h3>
-      <p>Participated in the Whopathon and talked with John Hill about his industry insights and suggestions.</p>
-    </div>
-    <figure class="event-photo">
-      <img src="Assets/Images/Whopathon.jpeg" alt="Students taking part in the Whopathon at the University of Limerick">
-    </figure>
-  </a>
-  <p></p>
-
-  <a class="event-feature event-feature-reverse event-link" href="EventsUL.html#budget-2027" aria-label="Open the Budget 2027 section">
-    <figure class="event-photo">
-      <img src="Assets/Images/Steven.webp" alt="Steven Kinsella speaking at an event">
-    </figure>
-    <div class="event-copy">
-      <p class="tag">&gt; BUDGET 2027</p>
-      <h3>BUDGET 2027</h3>
-      <p>Attended a talk with Steven Kinsella, discussing the new budget, the decision-making process and the effects it will have on Irish society.</p>
-    </div>
-  </a>
-
-  <a class="event-feature event-link" href="EventsUL.html#tines" aria-label="Open the Tines section">
-    <div class="event-copy">
-      <p class="tag">&gt; TINES</p>
-      <h3>TINES</h3>
-      <p>First year ISE students were challenged by ISE graduates at Tines to complete one of three prompts.</p>
-    </div>
-    <figure class="event-photo">
-      <img src="Assets/Images/Tines.jpeg" alt="Students taking part in the Tines hackathon">
-    </figure>
-  </a>
-
-  <a class="event-feature event-feature-reverse event-link" href="EventsUL.html#shannonside-capital" aria-label="Open the Shannonside Capital section">
-    <div class="event-copy">
-      <p class="tag">&gt; SHANNONSIDE CAPITAL</p>
-      <h3>SHANNONSIDE CAPITAL</h3>
-      <p>A residency talk with Brian Flynn</p>
-    </div>
-    <figure class="event-photo">
-      <img src="Assets/Images/Shannonside.jpg" alt="Shannonside Capital residency talk">
-    </figure>
-  </a>
-
-  <a class="event-feature event-feature-reverse event-link" href="EventsUL.html#eoin-p-obrien" aria-label="Open the Eoin P. O'Brien section">
-    <div class="event-copy">
-      <p class="tag">&gt; EOIN P. O'BRIEN</p>
-      <h3>Eoin P. O'Brien <span>— how to pivot</span></h3>
-      <p>Eoin explained the startup and investment process, focusing on flexibility, knowing your customer, and the ability to pivot to new solutions.</p>
-    </div>
-    <figure class="event-photo">
-      <img src="Assets/Images/Eoin.jpg" alt="Eoin P. O'Brien speaking at an event">
-    </figure>
-  </a>
-
-  <a class="event-feature event-link" href="EventsUL.html#george-dierberger" aria-label="Open the George Dierberger section">
-    <div class="event-copy">
-      <p class="tag">&gt; GEORGE DIERBERGER</p>
-      <h3>George Dierberger <span>— dealing with failure</span></h3>
-      <p>George showed how failure can be part of enterprise and why resilience is essential when projects face challenges.</p>
-    </div>
-    <figure class="event-photo">
-      <img src="Assets/Images/George.jpeg" alt="George Dierberger speaking at an event">
-    </figure>
-  </a>
 </section>
 
 <section id="education">
@@ -1145,6 +1075,76 @@
   </div>
 </section>
 
+<section id="events">
+  <h2><a href="EventsUL.html">Events@UL</a></h2>
+  <a class="event-feature event-link" href="EventsUL.html#whopathon" aria-label="Open the Whopathon section">
+    <div class="event-copy">
+      <p class="tag">&gt; WHOPATHON</p>
+      <h3>WHOPATHON</h3>
+      <p>Participated in the Whopathon and talked with John Hill about his industry insights and suggestions.</p>
+    </div>
+    <figure class="event-photo">
+      <img src="Assets/Images/Whopathon.jpeg" alt="Students taking part in the Whopathon at the University of Limerick">
+    </figure>
+  </a>
+  <p></p>
+
+  <a class="event-feature event-feature-reverse event-link" href="EventsUL.html#budget-2027" aria-label="Open the Budget 2027 section">
+    <figure class="event-photo">
+      <img src="Assets/Images/Steven.webp" alt="Steven Kinsella speaking at an event">
+    </figure>
+    <div class="event-copy">
+      <p class="tag">&gt; BUDGET 2027</p>
+      <h3>BUDGET 2027</h3>
+      <p>Attended a talk with Steven Kinsella, discussing the new budget, the decision-making process and the effects it will have on Irish society.</p>
+    </div>
+  </a>
+
+  <a class="event-feature event-link" href="EventsUL.html#tines" aria-label="Open the Tines section">
+    <div class="event-copy">
+      <p class="tag">&gt; TINES</p>
+      <h3>TINES</h3>
+      <p>First year ISE students were challenged by ISE graduates at Tines to complete one of three prompts.</p>
+    </div>
+    <figure class="event-photo">
+      <img src="Assets/Images/Tines.jpeg" alt="Students taking part in the Tines hackathon">
+    </figure>
+  </a>
+
+  <a class="event-feature event-feature-reverse event-link" href="EventsUL.html#shannonside-capital" aria-label="Open the Shannonside Capital section">
+    <div class="event-copy">
+      <p class="tag">&gt; SHANNONSIDE CAPITAL</p>
+      <h3>SHANNONSIDE CAPITAL</h3>
+      <p>A residency talk with Brian Flynn.</p>
+    </div>
+    <figure class="event-photo">
+      <img src="Assets/Images/Shannonside.jpg" alt="Shannonside Capital residency talk">
+    </figure>
+  </a>
+
+  <a class="event-feature event-feature-reverse event-link" href="EventsUL.html#eoin-p-obrien" aria-label="Open the Eoin P. O'Brien section">
+    <div class="event-copy">
+      <p class="tag">&gt; EOIN P. O'BRIEN</p>
+      <h3>Eoin P. O'Brien <span>— how to pivot</span></h3>
+      <p>Eoin explained the startup and investment process, focusing on flexibility, knowing your customer, and the ability to pivot to new solutions.</p>
+    </div>
+    <figure class="event-photo">
+      <img src="Assets/Images/Eoin.jpg" alt="Eoin P. O'Brien speaking at an event">
+    </figure>
+  </a>
+
+  <a class="event-feature event-link" href="EventsUL.html#george-dierberger" aria-label="Open the George Dierberger section">
+    <div class="event-copy">
+      <p class="tag">&gt; GEORGE DIERBERGER</p>
+      <h3>George Dierberger <span>— dealing with failure</span></h3>
+      <p>George showed how failure can be part of enterprise and why resilience is essential when projects face challenges.</p>
+    </div>
+    <figure class="event-photo">
+      <img src="Assets/Images/George.jpeg" alt="George Dierberger speaking at an event">
+    </figure>
+  </a>
+</section>
+
 <section id="development">
   <a class="development-link" href="Development.html">
   <h3>Library Skills Programme and Assignment Toolkit</h3>
@@ -1153,7 +1153,7 @@
 
 <section id="away">
   <h2>Away from the screen</h2>
-  <p class="cmd">My Intersts | What I like to do in my spare time</p>
+  <p class="cmd">What I like to do in my spare time</p>
   <div class="rural-life">
     <h3>Rural life</h3>
     <div class="rural-photos" aria-label="Rural life photos">
@@ -1189,7 +1189,7 @@
     <img src="Assets/Images/volleyball.jpeg" alt="Playing volleyball">
   </figure>
   <h3>History</h3>
-  <p>Understand the past, it is the context in which we live in</p>
+  <p>Understanding the past provides the context for the present.</p>
   <figure class="exchange-photo away-photo">
     <img src="Assets/Images/vintage.jpeg" alt="A vintage historical image">
   </figure>
