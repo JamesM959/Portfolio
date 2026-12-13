@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events@UL – James Miller</title>
+  <style>
+    :root {
+      --bg: #111;
+      --fg: #eee;
+      --mute: #999;
+      --line: #333;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    .section-nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      margin: 0 -20px;
+      padding: 10px 20px;
+      border-bottom: 1px solid var(--line);
+      background: rgb(17 17 17 / 94%);
+      backdrop-filter: blur(10px);
+    }
+
+    .section-nav a {
+      flex: 0 0 auto;
+      padding: 6px 10px;
+      margin: 0;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: inherit;
+      font-size: 0.78rem;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .section-nav a:hover,
+    .section-nav a:focus-visible {
+      color: var(--bg);
+      background: var(--fg);
+    }
+
+    .tag { color: var(--mute); font-weight: 700; }
+
+    h1 {
+      padding: 48px 0;
+      margin: 0;
+      font-size: clamp(2.4rem, 9vw, 4.5rem);
+      line-height: 1;
+    }
+
+    p {
+      max-width: 65ch;
+    }
+
+    .event-card {
+      margin: 0 0 24px;
+      padding: 28px 32px;
+      border: 2px solid #234a68;
+      border-radius: 20px;
+      background: #102d43;
+    }
+
+    .event-card h2 {
+      margin-top: 0;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 18px;
+      color: #fff;
+      text-decoration: none;
+      border-bottom: 2px solid #43b96b;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="section-nav" aria-label="Portfolio sections">
+      <a href="index.html#about">About</a>
+      <a href="index.html#ise">ISE</a>
+      <a href="index.html#work">Work</a>
+      <a href="index.html#events">Events@UL</a>
+      <a href="index.html#education">Education</a>
+      <a href="index.html#toolkit">Skills</a>
+      <a href="index.html#away">Interests</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <h1>Events@UL</h1>
+    <article id="whopathon" class="event-card">
+      <h2>WHOPATHON</h2>
+      <p>I Participated in the Whopathon and 
+        talked with John Hill where he shared industry insights and gave a presentation on entrepenurship.</p>
+      <p>This talk challanged me to explore new ideas and how to impliment and market them to consumers</p>
+    </article>
+    <article id="budget-2027" class="event-card">
+      <h2>Budget 2027</h2>
+      <p>Events, talks and opportunities at the University of Limerick.</p>
+    </article>
+    <article id="tines" class="event-card">
+      <h2>Tines</h2>
+      <p>First year ISE students were challenged by ISE graduates at Tines to develop a solution for one of three prompts.</p>
+  <ul>
+    <li>Volunteer timetabling</li>
+    <li>Treasury management</li>
+    <li>Student study groups</li>
+  </ul>
+  <p style="font-size: 0.875rem;">My team chose Treasury management. The events at ISE can be caotic for both the organiser and attendee
+    so we devolped a hosting website where the organiser can set up an event and send links for users to register their interests with a buit in Stripe checkout to manage funds.</p>
+    <p style="font-size: 0.875rem;">As a user I don't want a lengthy sign up process so, we aimed to keep the user experience as light as possible by sending a unique Qr code to the user's email.</p>
+    </article>
+    <a href="index.html#events">← Back to portfolio events</a>
+  </main>
+</body>
+</html>

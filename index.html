@@ -486,6 +486,10 @@
     object-fit: contain;
   }
 
+  .event-feature-reverse .event-photo {
+    order: -1;
+  }
+
   .tines-photo {
     float: right;
     width: 42%;
@@ -633,11 +637,11 @@
 <nav class="section-nav" aria-label="Portfolio sections">
   <a href="#about">About</a>
   <a href="#ise">ISE</a>
-  <a href="#work">W0RK</a>
-  <a href="#events">Events</a>
+  <a href="#work">Work</a>
+  <a href="#events">Events@UL</a>
   <a href="#education">Education</a>
   <a href="#toolkit">Skills</a>
-  <a href="#away">Intrests</a>
+  <a href="#away">Interests</a>
   <a href="#contact">Contact</a>
 </nav>
 
@@ -674,7 +678,7 @@
 </section>
 
 <section id="ise">
-  <h2>About ISE</h2>
+  <h2>What is ISE?</h2>
   <p>Immersive Software Engineering (ISE) at the University of Limerick is an integrated five-year BSc/MSc degree. It is built around doing the work rather than only studying it.</p>
   <div class="cols">
     <div>
@@ -690,15 +694,14 @@
       <p>Paid industry placements are part of the degree, so you graduate with substantial professional experience.</p>
     </div>
   </div>
-  <p class="mute">Replace this text with your own experience of the course: modules, studio projects, what you have learned so far.</p>
 </section>
 
 <section id="work">
   <h2>W0RK</h2>
   <div class="work-grid">
     <article class="work-card">
-      <h3>Project One</h3>
-      <p class="mute">One-line description</p>
+      <h3>Gaarp</h3>
+      <p class="mute">Devops Project hosted on AWS</p>
       <ul>
         <li>What it does and how it works.</li>
         <li>What you built or owned in it.</li>
@@ -711,8 +714,8 @@
     </article>
 
     <article class="work-card">
-      <h3>Project Two</h3>
-      <p class="mute">One-line description</p>
+      <h3>Hardware-Analyser and Meomry hierachy explorer</h3>
+      <p class="mute">Software that retrives data from linux files</p>
       <ul>
         <li>What it does and how it works.</li>
         <li>What you built or owned in it.</li>
@@ -754,8 +757,8 @@
 </section>
 
 <section id="events">
-  <h2>Events@UL</h2>
-  <a class="event-feature event-link" href="whopathon.html" aria-label="Open the Whopathon page">
+  <h2><a href="EventsUL.html">Events@UL</a></h2>
+  <a class="event-feature event-link" href="EventsUL.html#whopathon" aria-label="Open the Whopathon section">
     <div class="event-copy">
       <p class="tag">&gt; WHOPATHON</p>
       <h3>WHOPATHON</h3>
@@ -767,24 +770,27 @@
   </a>
   <p></p>
 
-  <h3>Budget 2027</h3>
-  <p class="tag">EVENT</p>
-  <p>What you did and who you met.</p>
+  <a class="event-feature event-feature-reverse event-link" href="EventsUL.html#budget-2027" aria-label="Open the Budget 2027 section">
+    <figure class="event-photo">
+      <img src="Assets/Images/Steven.webp" alt="Steven Bartlett speaking at an event">
+    </figure>
+    <div class="event-copy">
+      <p class="tag">&gt; BUDGET 2027</p>
+      <h3>BUDGET 2027</h3>
+      <p>What you did and who you met.</p>
+    </div>
+  </a>
 
-  <h3>Tines</h3>
-  <p class="tag">HACKATHON</p>
-  <p>First year ISE students were challanged by ISE graduates at Tines to complete one of three prompts: </p>
-  <figure class="event-photo tines-photo">
-    <img src="Assets/Images/Tines.jpeg" alt="Students taking part in the Tines hackathon">
-  </figure>
-  <ul>
-    <li>Volunteer timetabling</li>
-    <li>Treasury management</li>
-    <li>Student study groups</li>
-  </ul>
-  <p style="font-size: 0.875rem;">My team chose Treasury management. The events at ISE can be caotic for both the organiser and attendee
-    so we devolped a hosting website where the organiser can set up an event and send links for users to register their interests with a buit in Stripe checkout to manage funds.</p>
-    <p style="font-size: 0.875rem;">As a user I don't want a lengthy sign up process so, we aimed to keep the user experience as light as possible by sending a unique Qr code to the user's email.</p>
+  <a class="event-feature event-link" href="EventsUL.html#tines" aria-label="Open the Tines section">
+    <div class="event-copy">
+      <p class="tag">&gt; TINES</p>
+      <h3>TINES</h3>
+      <p>First year ISE students were challenged by ISE graduates at Tines to complete one of three prompts.</p>
+    </div>
+    <figure class="event-photo">
+      <img src="Assets/Images/Tines.jpeg" alt="Students taking part in the Tines hackathon">
+    </figure>
+  </a>
 </section>
 
 <section id="education">
@@ -878,7 +884,7 @@
     <img src="Assets/Images/volleyball.jpeg" alt="Playing volleyball">
   </figure>
   <h3>History</h3>
-  <p>To understand the present you must understand the past, it is the context in which we live in - James Miller Dec 2026</p>
+  <p>Understand the past, it is the context in which we live in</p>
   <figure class="exchange-photo away-photo">
     <img src="Assets/Images/vintage.jpeg" alt="A vintage historical image">
   </figure>
@@ -891,11 +897,11 @@
       <p></p>
     </article>
     <article class="reading-entry">
-      <h4>The David McWilliams Podcast </h4>
+      <h4><a href="https://shows.acast.com/the-david-mcwilliams-podcast" target="_blank" rel="noopener noreferrer">The David McWilliams Podcast ↗</a></h4>
       <p></p>
     </article>
     <article class="reading-entry">
-      <h4>The Diary Of A CEO with Steven Barlett</h4>
+      <h4><a href="https://stevenbartlett.com/doac/" target="_blank" rel="noopener noreferrer">The Diary Of A CEO with Steven Bartlett ↗</a></h4>
       <p></p>
     </article>
   </div>
@@ -904,8 +910,16 @@
     <div class="future-column">
       <h4>A</h4>
     </div>
+
     <div class="future-column">
-      <h4>B</h4>
+      <h4>Host an event at UL</h4>
+      <p style="font-size: 0.875rem;">I want to share some my intrests with others, 
+        ideally I would like to use the event website from the Tines Hackathon to get meet other students with similar hobbies. Some ideas I have for the event are:</p>
+        <ul>
+    <li>Ireland, from clan to country - the development of the island as a nation</li>
+    <li>Get rich slowly - the advantages of being young and engaging in fancial markets</li>
+    <li>...</li>
+  </ul>
     </div>
     <div class="future-column">
       <h4>C</h4>
