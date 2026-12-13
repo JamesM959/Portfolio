@@ -234,6 +234,56 @@
     border-bottom: 1px solid var(--line);
   }
 
+  .education-table {
+    max-width: 330px;
+    margin-top: 24px;
+    overflow-x: auto;
+  }
+
+  .education-table table {
+    min-width: 0;
+    table-layout: fixed;
+    font-size: 0.85rem;
+  }
+
+  .education-table th:first-child,
+  .education-table td:first-child {
+    width: 58%;
+  }
+
+  .education-table th:nth-child(2),
+  .education-table td:nth-child(2) {
+    width: 24%;
+    text-align: left;
+  }
+
+  .education-table th,
+  .education-table td {
+    padding: 8px 0;
+  }
+
+  .education-table th:not(:first-child),
+  .education-table td:not(:first-child) {
+    text-align: right;
+  }
+
+  .education-table tbody tr:last-child td {
+    border-bottom: 2px solid #19aee8;
+  }
+
+  .education-total {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 14px;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+
+  .education-total strong {
+    color: #19aee8;
+    font-weight: 700;
+  }
+
   .cols {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -490,6 +540,10 @@
     order: -1;
   }
 
+  .event-feature-text .event-copy {
+    grid-column: 1 / -1;
+  }
+
   .tines-photo {
     float: right;
     width: 42%;
@@ -674,7 +728,13 @@
 
 <section id="about">
   <h2>The person behind the computer</h2>
-  <p>A short paragraph about you: what you are studying, which languages you work in, and what you want from your upcoming residency.</p>
+  <h4>Values</h4>
+  <p>Going to a working, I have a few values that I would like to bring that are important to me</p>
+  <ul>
+      <li>Honesty</li>
+      <li>Responsability</li>
+      <li>Patience</li>
+    </ul>
 </section>
 
 <section id="ise">
@@ -710,7 +770,7 @@
         <span>Python</span>
         <span>TensorFlow</span>
       </div>
-      <a href="#">github.com/you/project-one ↗</a>
+      <a href="https://github.com/JamesM959/cs4421-astro-blog" target="_blank" rel="noopener noreferrer">github.com/JamesM959/cs4421-astro-blog ↗</a>
     </article>
 
     <article class="work-card">
@@ -724,7 +784,7 @@
         <span>C</span>
         <span>SDL3</span>
       </div>
-      <a href="#">github.com/you/project-two ↗</a>
+      <a href="https://github.com/LB2700/System-Spec-Analyser" target="_blank" rel="noopener noreferrer">github.com/LB2700/System-Spec-Analyser ↗</a>
     </article>
 
     <a class="work-card work-link" href="TreeRoute.html" aria-label="Open the TreeRoute project page">
@@ -791,6 +851,35 @@
       <img src="Assets/Images/Tines.jpeg" alt="Students taking part in the Tines hackathon">
     </figure>
   </a>
+
+  <a class="event-feature event-feature-text event-link" href="EventsUL.html#shannonside-capital" aria-label="Open the Shannonside Capital section">
+    <div class="event-copy">
+      <p class="tag">&gt; SHANNONSIDE CAPITAL</p>
+      <h3>SHANNONSIDE CAPITAL — RESIDENCY TALK</h3>
+      <p>Attended a residency talk from Shannonside Capital.</p>
+    </div>
+  </a>
+
+  <a class="event-feature event-feature-text event-link" href="EventsUL.html#birgit-penzenstadler" aria-label="Open the Birgit Penzenstadler section">
+    <div class="event-copy">
+      <p class="tag">&gt; BIRGIT PENZENSTADLER</p>
+      <h3>BIRGIT PENZENSTADLER</h3>
+    </div>
+  </a>
+
+  <a class="event-feature event-feature-text event-link" href="EventsUL.html#eoin-p-obrien" aria-label="Open the Eoin P. O'Brien section">
+    <div class="event-copy">
+      <p class="tag">&gt; EOIN P. O'BRIEN</p>
+      <h3>EOIN P. O'BRIEN</h3>
+    </div>
+  </a>
+
+  <a class="event-feature event-feature-text event-link" href="EventsUL.html#george-dierberger" aria-label="Open the George Dierberger section">
+    <div class="event-copy">
+      <p class="tag">&gt; GEORGE DIERBERGER</p>
+      <h3>GEORGE DIERBERGER</h3>
+    </div>
+  </a>
 </section>
 
 <section id="education">
@@ -802,12 +891,59 @@
 
   <h3>St Brigid's College Loughrea</h3>
   <p class="tag">Secondary school · 2020 – 2026 · Loughrea</p>
-  <p><strong>566</strong> / 625 cao points</p>
-  <ul>
-    <li>Computer Science — H2</li>
-    <li>Maths — H3</li>
-    <li>Engineering — H1</li>
-  </ul>
+  <div class="education-table">
+    <h3>Leaving Certificate</h3>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Subject</th>
+          <th scope="col">Level</th>
+          <th scope="col">Mark</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Computer Science</td>
+          <td>Higher</td>
+          <td>H2</td>
+        </tr>
+        <tr>
+          <td>Maths</td>
+          <td>Higher</td>
+          <td>H3</td>
+        </tr>
+        <tr>
+          <td>Engineering</td>
+          <td>Higher</td>
+          <td>H1</td>
+        </tr>
+        <tr>
+          <td>Gaeilge</td>
+          <td>Higher</td>
+          <td>H2</td>
+        </tr>
+        <tr>
+          <td>English</td>
+          <td>Higher</td>
+          <td>H3</td>
+        </tr>
+        <tr>
+          <td>History</td>
+          <td>Higher</td>
+          <td>H1</td>
+        </tr>
+        <tr>
+          <td>Agricultural Science</td>
+          <td>Higher</td>
+          <td>H2</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="education-total">
+      <span>Total points</span>
+      <strong>566 / 625</strong>
+    </div>
+  </div>
 </section>
 
 <section id="toolkit" class="skills-band">
