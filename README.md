@@ -1091,12 +1091,12 @@
 
   <a class="event-feature event-feature-reverse event-link" href="EventsUL.html#budget-2027" aria-label="Open the Budget 2027 section">
     <figure class="event-photo">
-      <img src="Assets/Images/Steven.webp" alt="Steven Kinsella speaking at an event">
+      <img src="Assets/Images/Steven.webp" alt="Stephen Kinsella speaking at an event">
     </figure>
     <div class="event-copy">
       <p class="tag">&gt; BUDGET 2027</p>
       <h3>BUDGET 2027</h3>
-      <p>Attended a talk with Steven Kinsella, discussing the new budget, the decision-making process and the effects it will have on Irish society.</p>
+      <p>Attended a talk with Stephen Kinsella, discussing the new budget, the decision-making process and the effects it will have on Irish society.</p>
     </div>
   </a>
 
