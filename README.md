@@ -4,13 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>James Miller – Portfolio</title>
-  <meta name="claude:search" content="A single-page personal portfolio for an Immersive Software Engineering student. It has an intro, an ISE section, selected projects, a repository archive, events, education, a toolkit list and contact links. Plain text layout with no background colour or artwork.">
+  <meta name="claude:search" content="A single-page personal portfolio for an Immersive Software Engineering student. It has an intro, an ISE section, selected projects, events, education, a toolkit list and contact links. Plain text layout with no background colour or artwork.">
   <style>
   :root {
-    --bg: #fff;
+    --bg: #dbeafe;
     --fg: #111;
     --mute: #666;
     --line: #ddd;
+    --note-bg: #fff4a8;
+    --note-fg: #332d00;
     box-sizing: border-box;
     padding-top: env(safe-area-inset-top, 0px);
     padding-bottom: env(safe-area-inset-bottom, 0px);
@@ -22,6 +24,8 @@
       --fg: #eee;
       --mute: #999;
       --line: #333;
+      --note-bg: #665f22;
+      --note-fg: #fffbd0;
     }
   }
 
@@ -57,9 +61,89 @@
     padding: 0 20px 60px;
   }
 
+  .intro-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
+    gap: 42px;
+    align-items: center;
+  }
+
+  .career-box {
+    position: relative;
+    align-self: end;
+    border: 0;
+    padding: 30px 24px 24px;
+    background: var(--note-bg);
+    color: var(--note-fg);
+    box-shadow: 4px 6px 0 rgb(0 0 0 / 12%);
+    transform: rotate(1.5deg);
+  }
+
+  .career-box::before {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    width: 76px;
+    height: 24px;
+    background: rgb(255 255 255 / 55%);
+    content: "";
+    transform: translateX(-50%) rotate(-2deg);
+  }
+
+  .career-box h2 {
+    margin: 0 0 12px;
+    font-size: 1.2rem;
+    font-family: "Comic Sans MS", "Bradley Hand", cursive;
+    font-weight: 700;
+  }
+
+  .career-box ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px 20px;
+    margin: 0;
+    padding-left: 20px;
+  }
+
+  .career-box li + li {
+    margin-top: 0;
+  }
+
   section {
     padding: 48px 0;
     border-top: 1px solid var(--line);
+    scroll-margin-top: 76px;
+  }
+
+  .section-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    margin: 0 -20px;
+    padding: 10px 20px;
+    border-bottom: 1px solid var(--line);
+    background: color-mix(in srgb, var(--bg) 94%, transparent);
+    backdrop-filter: blur(10px);
+  }
+
+  .section-nav a {
+    flex: 0 0 auto;
+    padding: 6px 10px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: inherit;
+    font-size: 0.78rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .section-nav a:hover,
+  .section-nav a:focus-visible {
+    color: var(--bg);
+    background: var(--fg);
   }
 
   h1 {
@@ -179,6 +263,85 @@
     content: "";
   }
 
+  .away-subsection {
+    margin: 30px 0 8px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+
+  .reading-bubble {
+    margin: 18px 0 8px;
+    padding: 26px 30px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: color-mix(in srgb, var(--bg) 88%, var(--fg));
+  }
+
+  .reading-label {
+    margin: 0 0 18px;
+    color: var(--mute);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .reading-entry {
+    margin-top: 14px;
+  }
+
+  .reading-entry:first-of-type {
+    margin-top: 0;
+  }
+
+  .reading-entry h4 {
+    margin: 0 0 6px;
+    font-size: 1.15rem;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .reading-entry p {
+    max-width: 760px;
+    margin: 0;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .future-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+  }
+
+  .future-column {
+    min-height: 120px;
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+
+  .future-column h4 {
+    margin: 0;
+    font-size: 1.15rem;
+  }
+
+  @media (max-width: 640px) {
+    .reading-bubble {
+      padding: 22px 18px;
+    }
+
+    .future-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .tines-photo {
+      float: none;
+      width: 100%;
+      margin: 20px 0;
+    }
+  }
+
   .skills-grid {
     display: grid;
     grid-template-columns: repeat(10, minmax(58px, 1fr));
@@ -259,10 +422,205 @@
     overflow-wrap: anywhere;
   }
 
+  .event-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: 20px;
+    align-items: stretch;
+    max-width: 780px;
+    margin-top: 28px;
+  }
+
+  .event-link {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .event-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(18px, 2.5vw, 26px);
+    color: #111;
+    background: #43b96b;
+    box-shadow: 12px 12px 0 #1f6b3d;
+  }
+
+  .event-copy .tag {
+    align-self: flex-start;
+    padding: 5px 9px;
+    color: #43b96b;
+    background: #111;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+
+  .event-copy h3 {
+    margin: 20px 0 14px;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 0.95;
+  }
+
+  .event-copy p:last-child {
+    max-width: 620px;
+    margin: 0;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    font-size: clamp(0.95rem, 1.7vw, 1.2rem);
+    font-weight: 700;
+    line-height: 1.35;
+  }
+
+  .event-photo {
+    display: flex;
+    margin: 0;
+    padding: 9px;
+    border: 2px solid #444;
+    background: #111;
+    box-shadow: 12px 12px 0 #1f6b3d;
+  }
+
+  .event-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .event-feature-reverse .event-photo {
+    order: -1;
+  }
+
+  .tines-photo {
+    float: right;
+    width: 42%;
+    max-width: 520px;
+    margin: 0 0 18px 24px;
+  }
+
+  .exchange-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(220px, 0.85fr);
+    gap: 24px;
+    align-items: center;
+    margin-top: 20px;
+  }
+
+  .exchange-photo {
+    margin: 0;
+    padding: 8px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+  }
+
+  .exchange-photo img {
+    display: block;
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+  }
+
+  .away-photo {
+    max-width: 280px;
+    margin: 16px 0;
+  }
+
+  .exchange-photos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .work-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 28px;
+  }
+
+  .work-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 280px;
+    margin-top: 42px;
+    padding: 26px;
+    color: #eee;
+    background: #111;
+    border: 2px solid #444;
+    box-shadow: 10px 10px 0 #1f6b3d;
+  }
+
+  .work-link {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .work-card h3 {
+    position: absolute;
+    top: -42px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    margin: 0;
+    padding: 7px 14px;
+    color: #111;
+    background: #43b96b;
+    border: 2px solid #1f6b3d;
+    box-shadow: 6px 6px 0 #1f6b3d;
+    font-size: 0.9rem;
+    line-height: 1;
+    letter-spacing: 0.04em;
+  }
+
+  .work-card .mute {
+    color: #aaa;
+  }
+
+  .work-card .pills {
+    margin-top: auto;
+    padding-top: 18px;
+  }
+
+  .work-card .pills span {
+    border-color: #666;
+  }
+
+  .work-card a {
+    margin-top: 12px;
+  }
+
   @media (max-width: 640px) {
+    .intro-layout {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    .career-box {
+      align-self: start;
+      transform: rotate(-1deg);
+    }
+
+    .career-box ul {
+      grid-template-columns: 1fr;
+    }
+
     .next-links {
       grid-template-columns: 1fr;
     }
+
+    .event-feature {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .exchange-feature {
+      grid-template-columns: 1fr;
+    }
+
+    .work-grid {
+      grid-template-columns: 1fr;
+    }
+
   }
 
   footer {
@@ -276,29 +634,51 @@
 <body>
 <main>
 
+<nav class="section-nav" aria-label="Portfolio sections">
+  <a href="#about">About</a>
+  <a href="#ise">ISE</a>
+  <a href="#work">Work</a>
+  <a href="#events">Events@UL</a>
+  <a href="#education">Education</a>
+  <a href="#toolkit">Skills</a>
+  <a href="#away">Interests</a>
+  <a href="#contact">Contact</a>
+</nav>
+
 <!--<div class="top">-->
 <!--  <div>LOC : IRELAND</div>-->
 <!--</div>-->
 
 <header style="padding:48px 0">
-  <p class="tag">PORTFOLIO · 2026</p>
-  <h1>James Miller</h1>
-  <p><em>Build big, dream bigger</em></p>
-  <p><strong>Immersive Software Engineering · Creator of Your Project</strong></p>
-  <p>First-year ISE student at the University of Limerick. A short line about what you enjoy building and learning.</p>
-  <a class="btn" href="#">↓ Download CV (PDF)</a>
-  <p class="mute">LAYER_01 : C / ASSEMBLY<br>LAYER_02 : PYTHON / JAVA<br>LAYER_03 : THE WEB<br>&gt;&gt;&gt; RESIDENCY.REQUEST · STATUS: OPEN</p>
+  <div class="intro-layout">
+    <div>
+      <p class="tag">PORTFOLIO · 2026</p>
+      <h1>James Miller</h1>
+      <p><em>Build big, dream bigger</em></p>
+      <p><strong>Immersive Software Engineering</strong></p>
+      <p>First year ISE student at the University of Limerick.</p>
+      <a class="btn" href="CV.pdf" download>↓ Download CV (PDF)</a>
+    </div>
+    <aside class="career-box">
+      <h2>Career interests</h2>
+      <ul>
+        <li>Software engineering</li>
+        <li>Web development</li>
+        <li>Game and interactive technology</li>
+        <li>Systems programming</li>
+        <li>Artificial intelligence</li>
+      </ul>
+    </aside>
+  </div>
 </header>
 
 <section id="about">
   <h2>The person behind the computer</h2>
   <p>A short paragraph about you: what you are studying, which languages you work in, and what you want from your upcoming residency.</p>
-  <p class="tag">BSC/MSC ISE · UL &nbsp;|&nbsp; QQI L5 &nbsp;|&nbsp; PUBLIC REPOS</p>
 </section>
 
 <section id="ise">
-  <h2>About ISE</h2>
-  <p class="cmd">&gt; WHAT.IS(“ISE”)</p>
+  <h2>What is ISE?</h2>
   <p>Immersive Software Engineering (ISE) at the University of Limerick is an integrated five-year BSc/MSc degree. It is built around doing the work rather than only studying it.</p>
   <div class="cols">
     <div>
@@ -314,112 +694,107 @@
       <p>Paid industry placements are part of the degree, so you graduate with substantial professional experience.</p>
     </div>
   </div>
-  <p class="mute">Replace this text with your own experience of the course: modules, studio projects, what you have learned so far.</p>
 </section>
 
 <section id="work">
   <h2>W0RK</h2>
-  <p class="cmd">&gt; INJECT.PROJECTS() · SELECTED : 03 · PINNED ON GITHUB</p>
+  <div class="work-grid">
+    <article class="work-card">
+      <h3>Gaarp</h3>
+      <p class="mute">Devops Project hosted on AWS</p>
+      <ul>
+        <li>What it does and how it works.</li>
+        <li>What you built or owned in it.</li>
+      </ul>
+      <div class="pills">
+        <span>Python</span>
+        <span>TensorFlow</span>
+      </div>
+      <a href="#">github.com/you/project-one ↗</a>
+    </article>
 
-  <h3>Project One</h3>
-  <p class="mute">One-line description</p>
-  <ul>
-    <li>What it does and how it works.</li>
-    <li>What you built or owned in it.</li>
-  </ul>
-  <div class="pills">
-    <span>Python</span>
-    <span>TensorFlow</span>
-  </div>
-  <a href="#">github.com/you/project-one ↗</a>
+    <article class="work-card">
+      <h3>Hardware-Analyser and Meomry hierachy explorer</h3>
+      <p class="mute">Software that retrives data from linux files</p>
+      <ul>
+        <li>What it does and how it works.</li>
+        <li>What you built or owned in it.</li>
+      </ul>
+      <div class="pills">
+        <span>C</span>
+        <span>SDL3</span>
+      </div>
+      <a href="#">github.com/you/project-two ↗</a>
+    </article>
 
-  <h3>Project Two</h3>
-  <p class="mute">One-line description</p>
-  <ul>
-    <li>What it does and how it works.</li>
-    <li>What you built or owned in it.</li>
-  </ul>
-  <div class="pills">
-    <span>C</span>
-    <span>SDL3</span>
-  </div>
-  <a href="#">github.com/you/project-two ↗</a>
+    <a class="work-card work-link" href="TreeRoute.html" aria-label="Open the TreeRoute project page">
+      <h3>TreeRoute — Hackathon Winner</h3>
+      <p class="mute">Hosted by Portershed · Jan 2026</p>
+      <ul>
+        <li>Built a pandas soil analyser in eight hours to help improve seedling survival.</li>
+        <li>Won first place out of eight teams after presenting to a panel of judges.</li>
+      </ul>
+      <div class="pills">
+        <span>Python</span>
+        <span>pandas</span>
+      </div>
+    </a>
 
-  <h3>Project Three</h3>
-  <p class="mute">One-line description</p>
-  <ul>
-    <li>What it does and how it works.</li>
-    <li>What you built or owned in it.</li>
-  </ul>
-  <div class="pills">
-    <span>Python</span>
-    <span>NumPy</span>
-  </div>
-  <a href="#">github.com/you/project-three ↗</a>
-</section>
-
-<section id="archive">
-  <h2>The archive</h2>
-  <p class="cmd">github.com/yourhandle · DEC 2026</p>
-  <div class="stats">
-    <div><b>00</b>Public repos</div>
-    <div><b>00</b>Followers</div>
-    <div><b>00</b>Languages &amp; tools</div>
-    <div><b>00</b>Achievements</div>
-  </div>
-  <div class="table">
-    <table>
-      <thead>
-        <tr>
-          <th>Repository</th>
-          <th>About</th>
-          <th>Lang</th>
-          <th>Updated</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><a href="#">repo-one</a></td>
-          <td>Short description.</td>
-          <td>Java</td>
-          <td>2026-11</td>
-        </tr>
-        <tr>
-          <td><a href="#">repo-two</a></td>
-          <td>Short description.</td>
-          <td>C</td>
-          <td>2026-11</td>
-        </tr>
-        <tr>
-          <td><a href="#">repo-three</a></td>
-          <td>Short description.</td>
-          <td>Python</td>
-          <td>2026-03</td>
-        </tr>
-      </tbody>
-    </table>
+    <article class="work-card">
+      <h3>Project Four</h3>
+      <p class="mute">One-line description</p>
+      <ul>
+        <li>What it does and how it works.</li>
+        <li>What you built or owned in it.</li>
+      </ul>
+      <div class="pills">
+        <span>Java</span>
+        <span>Git</span>
+      </div>
+      <a href="#">github.com/you/project-four ↗</a>
+    </article>
   </div>
 </section>
 
 <section id="events">
-  <h2>Events@UL</h2>
-  <p class="cmd">&gt; EVENTS.LOG()</p>
-  <h3>Whopathon</h3>
-  <p class="tag">HACKATHON</p>
-  <p>What you did and who you met.</p>
+  <h2><a href="EventsUL.html">Events@UL</a></h2>
+  <a class="event-feature event-link" href="EventsUL.html#whopathon" aria-label="Open the Whopathon section">
+    <div class="event-copy">
+      <p class="tag">&gt; WHOPATHON</p>
+      <h3>WHOPATHON</h3>
+      <p>Participated in the Whopathon and talked with John Hill about his industry insights and suggestions.</p>
+    </div>
+    <figure class="event-photo">
+      <img src="Assets/Images/Whopathon.jpeg" alt="Students taking part in the Whopathon at the University of Limerick">
+    </figure>
+  </a>
+  <p></p>
 
-  <h3>Budget 2027</h3>
-  <p class="tag">EVENT</p>
-  <p>What you did and who you met.</p>
+  <a class="event-feature event-feature-reverse event-link" href="EventsUL.html#budget-2027" aria-label="Open the Budget 2027 section">
+    <figure class="event-photo">
+      <img src="Assets/Images/Steven.webp" alt="Steven Bartlett speaking at an event">
+    </figure>
+    <div class="event-copy">
+      <p class="tag">&gt; BUDGET 2027</p>
+      <h3>BUDGET 2027</h3>
+      <p>What you did and who you met.</p>
+    </div>
+  </a>
 
-  <h3>Tines</h3>
-  <p class="tag">HACKATHON</p>
-  <p>What you did and who you met.</p>
+  <a class="event-feature event-link" href="EventsUL.html#tines" aria-label="Open the Tines section">
+    <div class="event-copy">
+      <p class="tag">&gt; TINES</p>
+      <h3>TINES</h3>
+      <p>First year ISE students were challenged by ISE graduates at Tines to complete one of three prompts.</p>
+    </div>
+    <figure class="event-photo">
+      <img src="Assets/Images/Tines.jpeg" alt="Students taking part in the Tines hackathon">
+    </figure>
+  </a>
 </section>
 
 <section id="education">
   <h2>Education</h2>
-  <p class="cmd">&gt; MEMORY.LOAD()</p>
 
   <h3>BSc/MSc Immersive Software Engineering</h3>
   <p class="tag">University of Limerick · 09/2026 — 10/2030 · LIMERICK, IRELAND</p>
@@ -483,16 +858,81 @@
 
 <section id="away">
   <h2>Away from the screen</h2>
-  <p class="cmd">OFFLINE.MODE : ACTIVE</p>
-  <p>Add the things you enjoy, make or explore away from software.</p>
+  <p class="cmd">What like I do in my spare time</p>
+  <h3>Rural life</h3>
+  <p>Farming</p>
+  <p>Bogwork</p>
+  <div class="exchange-feature">
+    <div>
+      <h3>Student Exchanges & Europe</h3>
+      <p>During my time at Saint Brigid's College, I was privileged to represent the school through the French exchange, Erasmus German exchange and Erasmus exchange in Italy programmes, where I experienced different cultures and traditions.</p>
+    </div>
+    <div class="exchange-photos">
+      <figure class="exchange-photo">
+        <img src="Assets/Images/France.jpg" alt="A view from France during a student exchange">
+      </figure>
+      <figure class="exchange-photo">
+        <img src="Assets/Images/italy.jpeg" alt="A view from Italy during an Erasmus exchange">
+      </figure>
+      <figure class="exchange-photo">
+        <img src="Assets/Images/Erasmus.jpeg" alt="Students during an Erasmus exchange">
+      </figure>
+    </div>
+  </div>
+  <h3>Volleyball</h3>
+  <figure class="exchange-photo away-photo">
+    <img src="Assets/Images/volleyball.jpeg" alt="Playing volleyball">
+  </figure>
+  <h3>History</h3>
+  <p>Understand the past, it is the context in which we live in</p>
+  <figure class="exchange-photo away-photo">
+    <img src="Assets/Images/vintage.jpeg" alt="A vintage historical image">
+  </figure>
+  
+  <h3 class="away-subsection">Reading and Podcasts</h3>
+  <div class="reading-bubble">
+    <p class="reading-label">Reading, podcasts, videos</p>
+    <article class="reading-entry">
+      <h4>1984 - Animal Farm by George Orwell </h4>
+      <p></p>
+    </article>
+    <article class="reading-entry">
+      <h4><a href="https://shows.acast.com/the-david-mcwilliams-podcast" target="_blank" rel="noopener noreferrer">The David McWilliams Podcast ↗</a></h4>
+      <p></p>
+    </article>
+    <article class="reading-entry">
+      <h4><a href="https://stevenbartlett.com/doac/" target="_blank" rel="noopener noreferrer">The Diary Of A CEO with Steven Bartlett ↗</a></h4>
+      <p></p>
+    </article>
+  </div>
+  <h3 class="away-subsection">Future Me</h3>
+  <div class="future-grid">
+    <div class="future-column">
+      <h4>A</h4>
+    </div>
+
+    <div class="future-column">
+      <h4>Host an event at UL</h4>
+      <p style="font-size: 0.875rem;">I want to share some my intrests with others, 
+        ideally I would like to use the event website from the Tines Hackathon to get meet other students with similar hobbies. Some ideas I have for the event are:</p>
+        <ul>
+    <li>Ireland, from clan to country - the development of the island as a nation</li>
+    <li>Get rich slowly - the advantages of being young and engaging in fancial markets</li>
+    <li>...</li>
+  </ul>
+    </div>
+    <div class="future-column">
+      <h4>C</h4>
+    </div>
+  </div>
 </section>
 
 <section id="contact">
   <div class="next-box">
     <h2><em>What's next?</em></h2>
-    <p>Open to residency roles</p>
+    <p>For professional enquiries, email is prefered</p>
     <div class="next-links">
-      <a class="btn contact-link" href="#">
+      <a class="btn contact-link" href="CV.pdf" download>
         <span>Download CV ↓</span>
         <span class="contact-detail">PDF document</span>
       </a>
@@ -513,7 +953,7 @@
   </div>
 </section>
 
-  <footer>Designed by James Miller · [2027] Galway, Ireland</footer>
+  <footer>Designed by <s>Caffeine and Claude</s> James Miller · [2027] Galway, Ireland</footer>
 </main>
 
 <script>
