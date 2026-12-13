@@ -337,7 +337,11 @@
   }
 
   .reading-entry {
-    margin-top: 14px;
+    margin-top: 12px;
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: color-mix(in srgb, var(--bg) 94%, var(--fg));
   }
 
   .reading-entry:first-of-type {
@@ -345,16 +349,17 @@
   }
 
   .reading-entry h4 {
-    margin: 0 0 6px;
-    font-size: 1.15rem;
-    text-decoration: underline;
-    text-underline-offset: 3px;
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.35;
   }
 
   .reading-entry p {
     max-width: 760px;
-    margin: 0;
+    margin: 8px 0 0;
     font-family: ui-sans-serif, system-ui, sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.5;
   }
 
   .future-grid {
@@ -374,6 +379,21 @@
   .future-column h4 {
     margin: 0;
     font-size: 1.15rem;
+  }
+
+  .future-column p {
+    margin: 12px 0 0;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+
+  .future-column ul {
+    margin: 12px 0 0;
+    padding-left: 20px;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.55;
   }
 
   @media (max-width: 640px) {
@@ -713,7 +733,7 @@
 <!--  <div>LOC : IRELAND</div>-->
 <!--</div>-->
 
-<header style="padding:48px 0">
+<header id="about" style="padding:48px 0">
   <div class="intro-layout">
     <div>
       <p class="tag">PORTFOLIO · 2026</p>
@@ -722,6 +742,14 @@
       <p><strong>Immersive Software Engineering</strong></p>
       <p>First year ISE student at the University of Limerick.</p>
       <a class="btn" href="CV.pdf" download>↓ Download CV (PDF)</a>
+      <h4>Values</h4>
+      <h3>Key values and ideas that influence me</h3>
+      <ul>
+      <li>Ambition: I have one life, so what do I want to do with it? With so many opportunities, I aim high and take chances, knowing I can try again.</li>
+      <li>Honesty: Being true </li>
+      <li>Responsibility: Own what you have done, whether good or bad.</li>
+      <li>Patience: Things take time</li>
+    </ul>
     </div>
     <aside class="career-box">
       <h2>Career interests</h2>
@@ -735,17 +763,6 @@
     </aside>
   </div>
 </header>
-
-<section id="about">
-  <h2>The person behind the computer</h2>
-  <h4>Values</h4>
-  <p>Going to a working, I have a few values that I would like to bring that are important to me</p>
-  <ul>
-      <li>Honesty</li>
-      <li>Responsibility</li>
-      <li>Patience</li>
-    </ul>
-</section>
 
 <section id="ise">
   <h2>What is ISE?</h2>
@@ -818,7 +835,7 @@
       <p class="mute">Event Hosting site made on 3B</p>
       <ul>
         <li>What it does and how it works.</li>
-        <li>What you built or owned in it.</li>
+        <li>For more info how the creation look at Events</li>
       </ul>
       <div class="pills">
         <span>3B</span>
@@ -868,8 +885,8 @@
   <a class="event-feature event-feature-reverse event-link" href="EventsUL.html#shannonside-capital" aria-label="Open the Shannonside Capital section">
     <div class="event-copy">
       <p class="tag">&gt; SHANNONSIDE CAPITAL</p>
-      <h3>SHANNONSIDE CAPITAL — RESIDENCY TALK</h3>
-      <p>Attended a residency talk from Shannonside Capital.</p>
+      <h3>SHANNONSIDE CAPITAL</h3>
+      <p>Attended a residency talk where Brian</p>
     </div>
     <figure class="event-photo">
       <img src="Assets/Images/Shannonside.jpg" alt="Shannonside Capital residency talk">
@@ -881,7 +898,9 @@
       <p class="tag">&gt; BIRGIT PENZENSTADLER</p>
       <h3>BIRGIT PENZENSTADLER</h3>
     </div>
-    <figure class="event-photo event-photo-placeholder" aria-hidden="true"></figure>
+    <figure class="event-photo">
+      <img src="Assets/Images/Brigit.jpeg" alt="Birgit Penzenstadler speaking at an event">
+    </figure>
   </a>
 
   <a class="event-feature event-feature-reverse event-link" href="EventsUL.html#eoin-p-obrien" aria-label="Open the Eoin P. O'Brien section">
@@ -899,7 +918,9 @@
       <p class="tag">&gt; GEORGE DIERBERGER</p>
       <h3>GEORGE DIERBERGER</h3>
     </div>
-    <figure class="event-photo event-photo-placeholder" aria-hidden="true"></figure>
+    <figure class="event-photo">
+      <img src="Assets/Images/George.jpeg" alt="George Dierberger speaking at an event">
+    </figure>
   </a>
 </section>
 
@@ -1050,49 +1071,47 @@
   <div class="reading-bubble">
     <p class="reading-label">Reading, podcasts, videos</p>
     <article class="reading-entry">
-      <h4>1984 - Animal Farm by George Orwell </h4>
-      <p></p>
+      <h4>1984 and Animal Farm — George Orwell</h4>
+      <p>Classic novels exploring authoritarianism, propaganda, and power.</p>
     </article>
     <article class="reading-entry">
       <h4><a href="https://shows.acast.com/the-david-mcwilliams-podcast" target="_blank" rel="noopener noreferrer">The David McWilliams Podcast ↗</a></h4>
-      <p></p>
+      <p>Economics, politics, and society with an Irish perspective.</p>
     </article>
     <article class="reading-entry">
       <h4><a href="https://stevenbartlett.com/doac/" target="_blank" rel="noopener noreferrer">The Diary Of A CEO with Steven Bartlett ↗</a></h4>
-      <p></p>
+      <p>Long-form conversations with entrepreneurs, thinkers, and leaders.</p>
     </article>
     <article class="reading-entry">
       <h4>Data Science from Scratch by Joel Grus</h4>
-      <p></p>
+      <p>A practical introduction to the ideas behind data science.</p>
     </article>
     <article class="reading-entry">
-      <h4>Buffettology by Mary Buffett<h4>
-      <p>How long-term investors value businesses, useful background for AI investment research. </p></p>
+      <h4>Buffettology by Mary Buffett</h4>
+      <p>How long-term investors value businesses, useful background for AI investment research.</p>
     </article>
   </div>
-  <h3 class="away-subsection">My Asperations</h3>
+  <h3 class="away-subsection">My Aspirations</h3>
   <div class="future-grid">
     <div class="future-column">
-      <h4>Getting ready for Residenscies</h4>
-      <p style="font-size: 0.875rem;">I am now halfway to R1&2 and while I have done so much at ISE I feel there is so much more to be done 
-        so, </p>
+      <h4>Getting ready for Residencies</h4>
+      <p>I am now halfway to R1 and R2. I have done so much at ISE, but I still feel there is much more to learn and achieve.</p>
     </div>
 
     <div class="future-column">
       <h4>Host an event at UL</h4>
-      <p style="font-size: 0.875rem;">I want to share some of my interests with others, 
-        ideally I would like to use the event website from the Tines Hackathon to get meet other students with similar hobbies.
+      <p>By May 1st, I want to hold an evetn and share some of my interests with others. Ideally, I would like to use the event website from the Tines Hackathon to meet other students with similar hobbies.
         Some ideas I have for the event are:</p>
-        <ul>
-    <li>Ireland, from clan to country - the development of the island as a nation</li>
-    <li>Get rich slowly - the advantages of being young and engaging in financial markets</li>
-    <li>Boom or bust - a brainstorming session where young entrepenours thro ideas against the wall to see what sticks</li>
-  </ul>
+      <ul>
+        <li>Ireland, from clan to country — the development of the island as a nation</li>
+        <li>Get rich slowly — the advantages of being young and engaging in financial markets</li>
+        <li>Boom or bust — a brainstorming session where young entrepreneurs throw ideas against the wall to see what sticks</li>
+      </ul>
     </div>
     <div class="future-column">
-      <h4>Users </h4>
-      <p style="font-size: 0.875rem;">- Continually devoelpe and market my projects instead of letting them sit in a Github repositry unused.
-         I hope have concurrent users by the end of first year, starting with Garrp as a hub to teach myself and others financial analysis, and Noted to create and host events.</p>
+      <h4>Users</h4>
+      <p>Continually develop and market my projects instead of letting them sit unused in a GitHub repository.
+       I hope to have concurrent users before 2028, starting with Gaarp as a hub to teach myself and others financial analysis, and Noted to create and host events.</p>
     </div>
   </div>
 </section>

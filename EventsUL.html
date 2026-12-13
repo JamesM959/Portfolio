@@ -97,6 +97,27 @@
       border: 1px solid #234a68;
     }
 
+    .tines-photos {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .tines-photos figure {
+      margin: 0;
+    }
+
+    .tines-photos img {
+      max-height: 240px;
+    }
+
+    @media (max-width: 560px) {
+      .tines-photos {
+        grid-template-columns: 1fr;
+      }
+    }
+
     a {
       display: inline-block;
       margin-top: 18px;
@@ -121,8 +142,8 @@
     <h1>Events@UL</h1>
     <article id="whopathon" class="event-card">
       <h2>WHOPATHON</h2>
-      <p>I Participated in the Whopathon and 
-        talked with John Hill where he shared industry insights and gave a presentation on entrepreneurship.</p>
+      <p>John Hill from Whop came to ISE to give a talk about his experience in entrepreneurship and held a hackathon using Whop — a Whopathon.</p>
+      <p>Whop primarily uses AI, so there was more focus on the business idea and marketing. At the end of the Whopathon, we were invited to present our ideas, and John Hill was impressed by their quality and by the number of students who presented.</p>
       <p>This talk challenged me to explore new ideas and how to implement and market them to consumers</p>
     </article>
     <article id="budget-2027" class="event-card">
@@ -132,8 +153,10 @@
     <article id="tines" class="event-card">
       <h2>Tines</h2>
       <p>First year ISE students were challenged by ISE graduates at Tines to develop a solution for one of three prompts.</p>
-      <figure><img src="Assets/Images/Tines2.jpg" alt="Students taking part in the Tines hackathon"></figure>
-      <figure><img src="Assets/Images/Tines3.jpeg" alt="Students working during the Tines hackathon"></figure>
+      <div class="tines-photos">
+        <figure><img src="Assets/Images/Noted.jpeg" alt="Students taking part in the Tines hackathon"></figure>
+        <figure><img src="Assets/Images/Noted2.jpeg" alt="Students working during the Tines hackathon"></figure>
+      </div>
   <ul>
     <li>Volunteer timetabling</li>
     <li>Treasury management</li>
@@ -141,7 +164,7 @@
   </ul>
   <p style="font-size: 0.875rem;">My team chose Treasury management. The events at ISE can be chaotic for both the organiser and attendee
     so we developed a hosting website where the organiser can set up an event and send links for users to register their interests with a built-in Stripe checkout to manage funds.</p>
-    <p style="font-size: 0.875rem;">As a user I don't want a lengthy sign up process so, we aimed to keep the user experience as light as possible by sending a unique Qr code to the user's email.</p>
+    <p style="font-size: 0.875rem;">As a user, I don't want a lengthy sign-up process, so we aimed to keep the user experience as light as possible by sending a unique QR code to the user's email.</p>
     </article>
     <article id="shannonside-capital" class="event-card">
       <h2>Shannonside Capital — Residency talk</h2>
@@ -157,6 +180,7 @@
     </article>
     <article id="george-dierberger" class="event-card">
       <h2>George Dierberger</h2>
+      <figure><img src="Assets/Images/George.jpeg" alt="George Dierberger speaking at an event"></figure>
     </article>
     <a href="index.html#events">← Back to portfolio events</a>
   </main>
