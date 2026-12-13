@@ -714,8 +714,8 @@
     </article>
 
     <article class="work-card">
-      <h3>Hardware-Analyser and Meomry hierachy explorer</h3>
-      <p class="mute">Software that retrives data from linux files</p>
+      <h3>Hardware Analyser and Memory Hierarchy Explorer</h3>
+      <p class="mute">Software that retrieves data from Linux files</p>
       <ul>
         <li>What it does and how it works.</li>
         <li>What you built or owned in it.</li>
@@ -913,11 +913,11 @@
 
     <div class="future-column">
       <h4>Host an event at UL</h4>
-      <p style="font-size: 0.875rem;">I want to share some my intrests with others, 
+      <p style="font-size: 0.875rem;">I want to share some of my interests with others, 
         ideally I would like to use the event website from the Tines Hackathon to get meet other students with similar hobbies. Some ideas I have for the event are:</p>
         <ul>
     <li>Ireland, from clan to country - the development of the island as a nation</li>
-    <li>Get rich slowly - the advantages of being young and engaging in fancial markets</li>
+    <li>Get rich slowly - the advantages of being young and engaging in financial markets</li>
     <li>...</li>
   </ul>
     </div>
@@ -930,7 +930,7 @@
 <section id="contact">
   <div class="next-box">
     <h2><em>What's next?</em></h2>
-    <p>For professional enquiries, email is prefered</p>
+    <p>For professional enquiries, email is preferred</p>
     <div class="next-links">
       <a class="btn contact-link" href="CV.pdf" download>
         <span>Download CV ↓</span>
