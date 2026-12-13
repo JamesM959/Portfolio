@@ -544,6 +544,10 @@
     grid-column: 1 / -1;
   }
 
+  .event-photo-placeholder {
+    min-height: 220px;
+  }
+
   .tines-photo {
     float: right;
     width: 42%;
@@ -723,10 +727,10 @@
       <h2>Career interests</h2>
       <ul>
         <li>Software engineering</li>
-        <li>Web development</li>
+        <li>Machine learning and AI</li>
         <li>Game and interactive technology</li>
         <li>Systems programming</li>
-        <li>Artificial intelligence</li>
+        <li>Embedded Systems</li>
       </ul>
     </aside>
   </div>
@@ -763,7 +767,7 @@
 </section>
 
 <section id="work">
-  <h2>W0RK</h2>
+  <h2>Projects</h2>
   <div class="work-grid">
     <article class="work-card">
       <h3>Gaarp</h3>
@@ -775,20 +779,23 @@
       <div class="pills">
         <span>AWS</span>
         <span>Docker</span>
+        <span>CI/CD Workflows</span>
+        <span>Github Actions</span>
       </div>
       <a href="https://github.com/JamesM959/cs4421-astro-blog" target="_blank" rel="noopener noreferrer">github.com/JamesM959/cs4421-astro-blog ↗</a>
     </article>
 
     <article class="work-card">
       <h3>Hardware Analyser and Memory Hierarchy Explorer</h3>
-      <p class="mute">Software that retrieves data from Linux files</p>
+      <p class="mute">A program in Java that retrieves data from Linux files and outputs details about the system</p>
       <ul>
-        <li>What it does and how it works.</li>
-        <li>What you built or owned in it.</li>
+        <li>Exlusive to linux</li>
+        <li>Reads system info files e.g CPU, RAM, USB and PCI buses</li>
       </ul>
       <div class="pills">
         <span>Java</span>
-        <span>SDL3</span>
+        <span>Git</span>
+        <span>Github</span>
       </div>
       <a href="https://github.com/LB2700/System-Spec-Analyser" target="_blank" rel="noopener noreferrer">github.com/LB2700/System-Spec-Analyser ↗</a>
     </article>
@@ -807,17 +814,17 @@
     </a>
 
     <article class="work-card">
-      <h3>Project Four</h3>
-      <p class="mute">One-line description</p>
+      <h3>Noted</h3>
+      <p class="mute">Event Hosting site made on 3B</p>
       <ul>
         <li>What it does and how it works.</li>
         <li>What you built or owned in it.</li>
       </ul>
       <div class="pills">
-        <span>Java</span>
+        <span>3B</span>
         <span>Git</span>
       </div>
-      <a href="#">github.com/you/project-four ↗</a>
+      <a href="https://www.tines.com"</a>
     </article>
   </div>
 </section>
@@ -843,7 +850,7 @@
     <div class="event-copy">
       <p class="tag">&gt; BUDGET 2027</p>
       <h3>BUDGET 2027</h3>
-      <p>What you did and who you met.</p>
+      <p>Attended a talk with Stephen Kinsella, discussing the new budget, the decision-making process and the effects it will have on Irish society</p>
     </div>
   </a>
 
@@ -858,33 +865,41 @@
     </figure>
   </a>
 
-  <a class="event-feature event-feature-text event-link" href="EventsUL.html#shannonside-capital" aria-label="Open the Shannonside Capital section">
+  <a class="event-feature event-feature-reverse event-link" href="EventsUL.html#shannonside-capital" aria-label="Open the Shannonside Capital section">
     <div class="event-copy">
       <p class="tag">&gt; SHANNONSIDE CAPITAL</p>
       <h3>SHANNONSIDE CAPITAL — RESIDENCY TALK</h3>
       <p>Attended a residency talk from Shannonside Capital.</p>
     </div>
+    <figure class="event-photo">
+      <img src="Assets/Images/Shannonside.jpg" alt="Shannonside Capital residency talk">
+    </figure>
   </a>
 
-  <a class="event-feature event-feature-text event-link" href="EventsUL.html#birgit-penzenstadler" aria-label="Open the Birgit Penzenstadler section">
+  <a class="event-feature event-link" href="EventsUL.html#birgit-penzenstadler" aria-label="Open the Birgit Penzenstadler section">
     <div class="event-copy">
       <p class="tag">&gt; BIRGIT PENZENSTADLER</p>
       <h3>BIRGIT PENZENSTADLER</h3>
     </div>
+    <figure class="event-photo event-photo-placeholder" aria-hidden="true"></figure>
   </a>
 
-  <a class="event-feature event-feature-text event-link" href="EventsUL.html#eoin-p-obrien" aria-label="Open the Eoin P. O'Brien section">
+  <a class="event-feature event-feature-reverse event-link" href="EventsUL.html#eoin-p-obrien" aria-label="Open the Eoin P. O'Brien section">
     <div class="event-copy">
       <p class="tag">&gt; EOIN P. O'BRIEN</p>
       <h3>EOIN P. O'BRIEN</h3>
     </div>
+    <figure class="event-photo">
+      <img src="Assets/Images/Eoin.jpg" alt="Eoin P. O'Brien speaking at an event">
+    </figure>
   </a>
 
-  <a class="event-feature event-feature-text event-link" href="EventsUL.html#george-dierberger" aria-label="Open the George Dierberger section">
+  <a class="event-feature event-link" href="EventsUL.html#george-dierberger" aria-label="Open the George Dierberger section">
     <div class="event-copy">
       <p class="tag">&gt; GEORGE DIERBERGER</p>
       <h3>GEORGE DIERBERGER</h3>
     </div>
+    <figure class="event-photo event-photo-placeholder" aria-hidden="true"></figure>
   </a>
 </section>
 
@@ -1046,25 +1061,38 @@
       <h4><a href="https://stevenbartlett.com/doac/" target="_blank" rel="noopener noreferrer">The Diary Of A CEO with Steven Bartlett ↗</a></h4>
       <p></p>
     </article>
+    <article class="reading-entry">
+      <h4>Data Science from Scratch by Joel Grus</h4>
+      <p></p>
+    </article>
+    <article class="reading-entry">
+      <h4>Buffettology by Mary Buffett<h4>
+      <p>How long-term investors value businesses, useful background for AI investment research. </p></p>
+    </article>
   </div>
-  <h3 class="away-subsection">Future Me</h3>
+  <h3 class="away-subsection">My Asperations</h3>
   <div class="future-grid">
     <div class="future-column">
-      <h4>A</h4>
+      <h4>Getting ready for Residenscies</h4>
+      <p style="font-size: 0.875rem;">I am now halfway to R1&2 and while I have done so much at ISE I feel there is so much more to be done 
+        so, </p>
     </div>
 
     <div class="future-column">
       <h4>Host an event at UL</h4>
       <p style="font-size: 0.875rem;">I want to share some of my interests with others, 
-        ideally I would like to use the event website from the Tines Hackathon to get meet other students with similar hobbies. Some ideas I have for the event are:</p>
+        ideally I would like to use the event website from the Tines Hackathon to get meet other students with similar hobbies.
+        Some ideas I have for the event are:</p>
         <ul>
     <li>Ireland, from clan to country - the development of the island as a nation</li>
     <li>Get rich slowly - the advantages of being young and engaging in financial markets</li>
-    <li>...</li>
+    <li>Boom or bust - a brainstorming session where young entrepenours thro ideas against the wall to see what sticks</li>
   </ul>
     </div>
     <div class="future-column">
-      <h4>C</h4>
+      <h4>Users </h4>
+      <p style="font-size: 0.875rem;">- Continually devoelpe and market my projects instead of letting them sit in a Github repositry unused.
+         I hope have concurrent users by the end of first year, starting with Garrp as a hub to teach myself and others financial analysis, and Noted to create and host events.</p>
     </div>
   </div>
 </section>
