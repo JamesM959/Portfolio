@@ -24,6 +24,38 @@
       padding: 48px 0 60px;
     }
 
+    .section-nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      margin: -48px 0 32px;
+      padding: 10px 0;
+      border-bottom: 1px solid #234a68;
+      background: rgba(17, 17, 17, 0.94);
+      backdrop-filter: blur(10px);
+    }
+
+    .section-nav a {
+      flex: 0 0 auto;
+      margin: 0;
+      padding: 6px 10px;
+      border: 1px solid #234a68;
+      border-radius: 999px;
+      color: #fff;
+      font-size: 0.78rem;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .section-nav a:hover,
+    .section-nav a:focus-visible {
+      color: #111;
+      background: #fff;
+    }
+
     .project-card {
       margin: 0 0 24px;
       padding: 28px 32px;
@@ -56,37 +88,75 @@
     }
 
     .project-card h2 { margin-top: 0; }
+    .project-card h4 {
+      display: inline-block;
+      margin: 0 14px 12px 0;
+    }
+
+    .project-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .project-gallery figure {
+      margin: 0;
+      overflow: hidden;
+      border: 1px solid #234a68;
+      border-radius: 12px;
+      background: #111;
+    }
+
+    .project-gallery img {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    @media (max-width: 640px) {
+      .project-gallery { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
   <main class="content">
+    <nav class="section-nav" aria-label="Portfolio sections">
+      <a href="index.html#about">Home</a><a href="index.html#ise">ISE</a><a href="index.html#values">Values</a><a href="index.html#work">Projects</a><a href="index.html#events">Events@UL</a><a href="index.html#education">Education</a><a href="index.html#toolkit">Skills</a><a href="index.html#development">Development</a><a href="index.html#away">Interests</a><a href="index.html#contact">Contact</a>
+    </nav>
     <h1>Projects</h1>
-    <article class="project-card">
+    <article class="project-card" id="gaarp">
       <h2>Gaarp</h2>
-      <h4>Individual</h4>
-      <h4>In development</h4>
+      <h4>Individual - In development</h4>
       <p>DevOps project hosted on AWS.</p>
       <a href="https://github.com/JamesM959/cs4421-astro-blog" target="_blank" rel="noopener noreferrer">Gaarp ↗</a>
     </article>
-    <article class="project-card">
+    <article class="project-card" id="hardware-analyser">
       <h2>Hardware Analyser</h2>
-      <h4>Colaberative</h4>
-      <h4>Completed</h4>
-      <p>Software that retrieves data from Linux files.</p>
+      <h4>Collaborative - Completed</h4>
+      <p>Hardware Analyser and Memory Hierarchy Explorer software that retrieves data from Linux files.</p>
       <a href="https://github.com/LB2700/System-Spec-Analyser" target="_blank" rel="noopener noreferrer">Hardware Analyser ↗</a>
     </article>
-    <article class="project-card">
-      <h2>TreeRoute</h2>
+    <article class="project-card" id="treeroute">
+      <h2><a href="https://portershed.com/portershed-leaving-cert-hackathon-2026/" target="_blank" rel="noopener noreferrer">TreeRoute ↗</a></h2>
       <p class="tag">Hackathon Winner · Portershed · Jan 2026</p>
-      <h4>Colaberative - Completed</h4>
+      <h4>Collaborative - Completed</h4>
       
       <p>Built a pandas soil analyser in eight hours to help improve seedling survival, then presented it to a panel of judges and won first place out of eight teams.</p>
+      <div class="project-gallery" aria-label="TreeRoute project images">
+        <figure><img src="Assets/Images/Treeroute.jpg" alt="TreeRoute project image one"></figure>
+        <figure><img src="Assets/Images/Treeroute2.jpg" alt="TreeRoute project image two"></figure>
+      </div>
     </article>
-    <article class="project-card">
-      <h2>Event Hosting</h2>
-      <h4>Colaberative</h4>
-      <h4>In development</h4>
-      <p>Project details coming soon.</p>
+    <article class="project-card" id="noted">
+      <h2>Noted</h2>
+      <h4>Collaborative - In development</h4>
+      <p>Allows organisers to host events without having to manually handle money.</p>
+      <div class="project-gallery" aria-label="Noted project images">
+        <figure><img src="Assets/Images/Noted.jpeg" alt="Noted project image one"></figure>
+        <figure><img src="Assets/Images/Noted2.jpeg" alt="Noted project image two"></figure>
+      </div>
     </article>
     <a href="index.html#work">← Back to selected work</a>
   </main>
